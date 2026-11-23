@@ -129,10 +129,12 @@ newsletter: true
 ### 배당
 
 - **11/30(월)** CJ  
+  지급 기준일부터 1개월 내 (\~12/30)  
   주당 1,500원  
   시가배당률 0.8%  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800712)
 - **11/30(월)** CJ제일제당  
+  지급 기준일부터 1개월 내 (\~12/30)  
   주당 1,500원  
   시가배당률 0.8%  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800711)
@@ -152,6 +154,7 @@ newsletter: true
   시가배당률 1.1%  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800802)
 - **11/30(월)** SK하이닉스  
+  지급 기준일부터 1개월 내 (\~12/30)  
   주당 20,000원  
   시가배당률 1.56%  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800045)
