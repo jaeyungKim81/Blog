@@ -45,12 +45,6 @@ newsletter: true
   공모 규모 198억원  
   아이비케이투자증권  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260825000476)
-- **9/18(금)** 엘리스그룹  
-  청약 \~9/21  
-  70,400\~90,500원  
-  공모 규모 1,564억원  
-  미래에셋증권  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260904000517)
 - **10/1(목)** 멜콘  
   청약 \~10/2  
   환불 10/7  
@@ -65,6 +59,12 @@ newsletter: true
   공모 규모 188억원  
   하나증권  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828001853)
+- **10/7(수)** 엘리스그룹  
+  청약 \~10/8  
+  70,400\~90,500원  
+  공모 규모 1,564억원  
+  미래에셋증권  
+  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260904000517)
 - **10/12(월)** 래블업  
   청약 \~10/13  
   20,000\~23,000원  
@@ -135,12 +135,6 @@ newsletter: true
 
 ### 유상증자
 
-- **9/30(수)** 고려아연  
-  납입일  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260721800944)
-- **10/6(화)** 삼성물산  
-  신주배정기준일  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828800769)
 - **10/6(화)** 삼성바이오로직스  
   신주배정기준일  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828000001)

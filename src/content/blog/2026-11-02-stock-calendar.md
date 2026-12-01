@@ -191,11 +191,6 @@ newsletter: true
   주당 1,167원  
   시가배당률 0.8%  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800391)
-- **11/30(월)** SK  
-  지급 12/17  
-  주당 830원  
-  시가배당률 1.1%  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800803)
 - **11/30(월)** SK텔레콤  
   지급 12/17  
   주당 830원  
@@ -228,9 +223,6 @@ newsletter: true
 - **11/27(금)** 기업은행  
   소각예정일  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261023800699)
-- **12/1(화)** LG  
-  소각용 자사주 취득 개시  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800534)
 - **12/1(화)** LG화학  
   소각용 자사주 취득 개시  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800492)
@@ -264,19 +256,6 @@ newsletter: true
 - **11/27(금)** NAVER  
   신주 상장예정일  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000311)
-- **11/30(월)** 하이브  
-  납입일  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800573)
-
-## 지난주 청약 결과
-
-- **10/28(수)** 엠비디  
-  청약 \~10/29  
-  환불 11/2  
-  9,600\~11,700원  
-  공모 규모 192억원  
-  하나증권  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015000329)
 
 ---
 

@@ -35,12 +35,6 @@ newsletter: true
   공모 규모 125억원  
   신영증권  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000235)
-- **11/24(화)** 제논  
-  청약 \~11/25  
-  9,700\~12,200원  
-  공모 규모 213억원  
-  삼성증권  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001531)
 - **11/24(화)** 케이엠에프  
   청약 \~11/25  
   15,000\~17,800원  
@@ -97,6 +91,12 @@ newsletter: true
   공모 규모 216억원  
   KB증권  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000341)
+- **12/14(월)** 제논  
+  청약 \~12/15  
+  9,700\~12,200원  
+  공모 규모 213억원  
+  삼성증권  
+  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001531)
 - **12/14(월)** KTE  
   청약 \~12/15  
   19,000\~23,000원  
@@ -126,11 +126,6 @@ newsletter: true
   주당 5,000원  
   시가배당률 0.6%  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261104800480)
-- **11/30(월)** CJ  
-  지급 기준일부터 1개월 내 (\~12/30)  
-  주당 1,500원  
-  시가배당률 0.8%  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800712)
 - **11/30(월)** CJ제일제당  
   지급 기준일부터 1개월 내 (\~12/30)  
   주당 1,500원  
@@ -141,11 +136,6 @@ newsletter: true
   주당 2,000원  
   시가배당률 0.7%  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113801151)
-- **11/30(월)** SK  
-  지급 12/17  
-  주당 830원  
-  시가배당률 1.1%  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800803)
 - **11/30(월)** SK텔레콤  
   지급 12/17  
   주당 830원  
@@ -193,9 +183,6 @@ newsletter: true
 - **11/30(월)** 신세계  
   소각예정일  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110800292)
-- **12/1(화)** LG  
-  소각용 자사주 취득 개시  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800534)
 - **12/1(화)** LG화학  
   소각용 자사주 취득 개시  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800492)
@@ -216,9 +203,6 @@ newsletter: true
 - **11/27(금)** NAVER  
   신주 상장예정일  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000311)
-- **11/30(월)** 하이브  
-  납입일  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800573)
 
 ## 지난주 청약 결과
 

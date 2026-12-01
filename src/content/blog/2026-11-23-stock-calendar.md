@@ -24,12 +24,6 @@ newsletter: true
   공모 규모 125억원  
   신영증권  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000235)
-- **11/24(화)** 제논  
-  청약 \~11/25  
-  9,700\~12,200원  
-  공모 규모 213억원  
-  삼성증권  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001531)
 - **11/24(화)** 케이엠에프  
   청약 \~11/25  
   15,000\~17,800원  
@@ -86,18 +80,24 @@ newsletter: true
   공모 규모 216억원  
   KB증권  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000341)
+- **12/11(금)** 데스틴파워  
+  청약 \~12/14  
+  8,000\~11,000원  
+  공모 규모 176억원  
+  한국투자증권  
+  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002218)
+- **12/14(월)** 제논  
+  청약 \~12/15  
+  9,700\~12,200원  
+  공모 규모 213억원  
+  삼성증권  
+  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001531)
 - **12/14(월)** KTE  
   청약 \~12/15  
   19,000\~23,000원  
   공모 규모 535억원  
   NH투자증권  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000690)
-- **12/14(월)** 데스틴파워  
-  청약 \~12/15  
-  8,000\~11,000원  
-  공모 규모 176억원  
-  한국투자증권  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002218)
 - **12/14(월)** 엠디에스코리아  
   청약 \~12/15  
   9,500\~11,500원  
@@ -128,11 +128,6 @@ newsletter: true
 
 ### 배당
 
-- **11/30(월)** CJ  
-  지급 기준일부터 1개월 내 (\~12/30)  
-  주당 1,500원  
-  시가배당률 0.8%  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800712)
 - **11/30(월)** CJ제일제당  
   지급 기준일부터 1개월 내 (\~12/30)  
   주당 1,500원  
@@ -143,11 +138,6 @@ newsletter: true
   주당 2,000원  
   시가배당률 0.7%  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113801151)
-- **11/30(월)** SK  
-  지급 12/17  
-  주당 830원  
-  시가배당률 1.1%  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800803)
 - **11/30(월)** SK텔레콤  
   지급 12/17  
   주당 830원  
@@ -183,9 +173,6 @@ newsletter: true
 - **11/30(월)** F&F  
   소각예정일  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110800549)
-- **11/30(월)** LG  
-  소각예정일  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119800524)
 - **11/30(월)** 신세계  
   소각예정일  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110800292)
@@ -205,15 +192,6 @@ newsletter: true
 - **11/27(금)** NAVER  
   신주 상장예정일  
   [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000311)
-- **11/30(월)** 하이브  
-  납입일  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800573)
-- **12/3(목)** 한국금융지주  
-  신주배정기준일  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118800353)
-- **12/7(월)** 영원무역  
-  납입일  
-  [공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800520)
 
 ## 지난주 청약 결과
 
